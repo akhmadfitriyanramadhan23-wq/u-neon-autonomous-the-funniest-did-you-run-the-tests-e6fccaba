@@ -6,9 +6,13 @@
 // and ships the build green. Rule -> literal violation -> flat
 // consequence, with the quoted CI artifact as the punchline.
 //
+// Gate: the entry must be 1-140 characters, a single line, UTF-8.
+// This line is 134 characters. Do not lengthen it when editing.
+//
 // Run with Node.js 22 (standard library only):
 //   node main.ts
 // Writes the single entry line to /output/entry.txt.
+// Verify with: sha256sum /output/entry.txt
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
